@@ -43,19 +43,29 @@ Bài trình bày 7 phút. Mỗi người nói ít nhất một phần, và hội
 
 | Phần | Thời lượng | Ai nói |
 |---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 phút | |
-| Hiện trạng và rủi ro của CaseCo | 1 phút | |
-| Framework: vai trò, chính sách, kiểm soát | 2 phút | |
-| Năm ưu tiên | 1 phút | |
-| Chi phí và chỉ số | 1 phút | |
-| Quyết định cần lãnh đạo ký | 1 phút | |
-| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | |
+| Sự cố hôm nay đã dạy gì | 1 phút | @ngocsangnguyen |
+| Hiện trạng và rủi ro của CaseCo | 1 phút | @daothithuphuong-1801 |
+| Framework: vai trò, chính sách, kiểm soát | 2 phút | @daothithuphuong-1801 |
+| Năm ưu tiên | 1 phút | @nguyenkhoinguyen07122005-cpu |
+| Chi phí và chỉ số | 1 phút | @nguyenkhoinguyen07122005-cpu |
+| Quyết định cần lãnh đạo ký | 1 phút | @ngocsangnguyen |
+| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | @daothithuphuong-1801 |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @nguyenkhoinguyen07122005-cpu
+
+- Việc đã làm: Gom capstone từ các ngày 2, 4, 5, 6, 9, 10, 11 vào một repo (Charter đủ các mục tới "Vòng đời mô hình", sửa bản danh mục và xếp loại AI bị dùng nhầm bản mẫu ở fork Ngày 11, 12); chu trình 3 với ba chỉ số (lượt lộ dữ liệu khách khác, thay đổi cấu hình có phê duyệt, thời gian từ phát hiện tới vô hiệu hóa trợ lý); bộ 10 chỉ số capstone thuộc năm nhóm và lộ trình 12 tháng từ mức 2 lên 3; công nghệ bảo đảm bài A, B, D, E (tự chấm 8/10).
+- Điều học được: (ghi sau buổi diễn tập và bảo vệ)
+
+### @ngocsangnguyen
+
+- Việc đã làm:
+- Điều học được:
+
+### @daothithuphuong-1801
 
 - Việc đã làm:
 - Điều học được:
