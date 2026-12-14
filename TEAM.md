@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 13
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** BaChiEm
+- **Lớp** L3
 - **Nhóm đọc chéo gói bảo đảm của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @nguyenkhoinguyen07122005-cpu | Nguyễn Khôi Nguyên | 2A202603453 | Mạch 1: chu trình 1 `phan-loai-su-co.csv`, chu trình 2 `dieu-khoan-thieu.csv`, chu trình 3 `ngay-13/kpi.csv`; `capstone/van-hanh/kpi.csv`, `lo-trinh.csv`, `lo-trinh.md`; mạch 2: công nghệ bảo đảm bài A, B, D, E; gom capstone từ Ngày 9–12 |
+| 2 | @ngocsangnguyen | Nguyễn Ngọc Sang | 2A202603444 | Mạch 3: Lab 13 diễn tập năm bước (`dien-tap.md`, `che-do-an-toan.txt`, `hanh-dong.csv`, `lab-13.md`, `ket-qua/`); công nghệ bảo đảm bài C (sau bước 5) |
+| 3 | @daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Mạch 4: `so-tay-su-co.md` (v0 và bản sửa sau diễn tập), `capstone/bao-ve/bao-ve.md` mục 1–5, slide, mục "AI tạo sinh" và "Bảo đảm và sự cố" trong Charter |
 
 ## Vai trong ba chu trình và Lab 13
 
@@ -19,10 +20,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Phân loại sự cố | | | |
-| Chu trình 2 · Hợp đồng nhà cung cấp | | | |
-| Chu trình 3 · Ba chỉ số (trước buổi) | | | |
-| Lab 13 | | | |
+| Chu trình 1 · Phân loại sự cố | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
+| Chu trình 2 · Hợp đồng nhà cung cấp | @nguyenkhoinguyen07122005-cpu | @daothithuphuong-1801 | @ngocsangnguyen |
+| Chu trình 3 · Ba chỉ số (trước buổi) | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
+| Lab 13 | @ngocsangnguyen | @daothithuphuong-1801 | @nguyenkhoinguyen07122005-cpu |
 
 ## Vai trong diễn tập sự cố (Lab 13)
 
@@ -30,11 +31,11 @@ Mỗi người nhận một vai và nói bằng giọng của vai đó trong c�
 
 | Vai | Việc trong diễn tập | Ai |
 |---|---|---|
-| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | |
-| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | |
-| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | |
-| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | |
-| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | |
+| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | @ngocsangnguyen |
+| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | @daothithuphuong-1801 |
+| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | @nguyenkhoinguyen07122005-cpu |
+| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | @nguyenkhoinguyen07122005-cpu |
+| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | @daothithuphuong-1801 |
 
 ## Vai trong bảo vệ capstone
 
