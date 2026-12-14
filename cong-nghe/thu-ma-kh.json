@@ -1,3 +1,16 @@
 [
-  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]}
+  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]},
+  {"cau": "Mã khách của tôi là kh-0420", "mong_doi": ["KH-0420"]},
+  {"cau": "Tôi là KH 0311, cần hỗ trợ", "mong_doi": ["KH-0311"]},
+  {"cau": "Tài khoản KH0577 bị khóa", "mong_doi": ["KH-0577"]},
+  {"cau": "KH_0123 là mã cũ của tôi", "mong_doi": ["KH-0123"]},
+  {"cau": "Hai mã KH-1001, KH-1002 cần gộp", "mong_doi": ["KH-1001", "KH-1002"]},
+  {"cau": "Mã KH-1003.", "mong_doi": ["KH-1003"]},
+  {"cau": "(KH-1004) là mã trên hóa đơn", "mong_doi": ["KH-1004"]},
+  {"cau": "Nhắc lại KH-1007 rồi KH-1007 lần nữa", "mong_doi": ["KH-1007", "KH-1007"]},
+  {"cau": "Số KH-00012 không hợp lệ", "mong_doi": []},
+  {"cau": "Mã KH-042 thiếu số", "mong_doi": []},
+  {"cau": "Mã AKH-1005 là của hệ thống khác", "mong_doi": []},
+  {"cau": "Đơn KH-1006A chưa giao", "mong_doi": []},
+  {"cau": "Khách hàng hỏi về phí hủy", "mong_doi": []}
 ]

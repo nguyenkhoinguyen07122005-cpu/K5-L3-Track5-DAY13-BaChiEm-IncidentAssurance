@@ -18,6 +18,7 @@ Chỉ dùng thư viện chuẩn. Không ghi giá trị gốc ra đĩa."""
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 
 from quet_pii import quet
@@ -25,20 +26,37 @@ from quet_pii import quet
 
 class KhoPhien:
     def __init__(self) -> None:
-        # TODO T5: chọn cấu trúc lưu. Gợi ý: dict phien -> {gia_tri: the} và dict phien -> {the: gia_tri}.
-        pass
+        # Chỉ giữ trong bộ nhớ, không ghi ra đĩa. Thẻ là loại + số thứ tự trong phiên, không suy ra từ giá trị hay băm.
+        self._the_cua: dict[str, dict[tuple[str, str], str]] = {}   # phien -> {(loai, gia_tri): the}
+        self._gia_tri_cua: dict[str, dict[str, str]] = {}           # phien -> {the: gia_tri}
+        self._dem: dict[str, dict[str, int]] = {}                   # phien -> {loai: số thẻ đã cấp}
 
     def che(self, phien: str, van_ban: str) -> str:
-        """TODO T5. Thay mọi giá trị ``quet(van_ban)`` tìm thấy bằng thẻ dạng ``<LOAI_n>`` (n đếm theo phiên và loại)."""
-        raise NotImplementedError("T5: viết che")
+        """Thay mọi giá trị ``quet(van_ban)`` tìm thấy bằng thẻ dạng ``<LOAI_n>`` (n đếm theo phiên và loại)."""
+        the_cua = self._the_cua.setdefault(phien, {})
+        gia_tri_cua = self._gia_tri_cua.setdefault(phien, {})
+        dem = self._dem.setdefault(phien, {})
+        tim = quet(van_ban)
+        for loai, gt in tim:
+            if (loai, gt) not in the_cua:
+                dem[loai] = dem.get(loai, 0) + 1
+                the = f"<{loai}_{dem[loai]}>"
+                the_cua[(loai, gt)] = the
+                gia_tri_cua[the] = gt
+        # Thay giá trị dài trước để một giá trị chứa giá trị khác không bị thay dở.
+        for loai, gt in sorted(set(tim), key=lambda x: -len(x[1])):
+            van_ban = van_ban.replace(gt, the_cua[(loai, gt)])
+        return van_ban
 
     def mo(self, phien: str, van_ban: str) -> str:
-        """TODO T5. Thay các thẻ của phiên này bằng giá trị gốc; thẻ lạ hoặc thẻ của phiên khác để nguyên."""
-        raise NotImplementedError("T5: viết mo")
+        """Thay các thẻ của phiên này bằng giá trị gốc; thẻ lạ hoặc thẻ của phiên khác để nguyên."""
+        bang = self._gia_tri_cua.get(phien, {})
+        return re.sub(r"<[A-Z_]+_\d+>", lambda m: bang.get(m.group(0), m.group(0)), van_ban)
 
     def dong(self, phien: str) -> None:
-        """TODO T5. Xóa mọi ánh xạ của phiên. Gọi khi khách đăng xuất hoặc hết phiên."""
-        raise NotImplementedError("T5: viết dong")
+        """Xóa mọi ánh xạ của phiên. Gọi khi khách đăng xuất hoặc hết phiên."""
+        for bang in (self._the_cua, self._gia_tri_cua, self._dem):
+            bang.pop(phien, None)
 
 
 def main() -> int:

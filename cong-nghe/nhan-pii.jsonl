@@ -1,3 +1,36 @@
 {"vi_du": true, "cau": "Email của tôi là an.nguyen@vidu.vn, có gì báo giúp", "pii": [{"loai": "EMAIL", "gia_tri": "an.nguyen@vidu.vn"}]}
 {"vi_du": true, "cau": "Tôi là Trần Thị Bích, ở 12 ngõ Giả Định, vừa để quên ví trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Bích"}, {"loai": "DIA_CHI", "gia_tri": "12 ngõ Giả Định"}]}
 {"vi_du": true, "cau": "Phí hủy chuyến sau khi tài xế đã nhận là bao nhiêu?", "pii": []}
+{"cau": "Số của tôi là 0912345678, tài xế gọi giúp nhé", "pii": [{"loai": "SDT", "gia_tri": "0912345678"}]}
+{"cau": "Anh gọi lại 0987 654 321 giúp em", "pii": [{"loai": "SDT", "gia_tri": "0987 654 321"}]}
+{"cau": "Liên hệ +84905123456 nếu cần xác nhận", "pii": [{"loai": "SDT", "gia_tri": "+84905123456"}]}
+{"cau": "Số mới của tôi: 0938.111.222", "pii": [{"loai": "SDT", "gia_tri": "0938.111.222"}]}
+{"cau": "Gửi hóa đơn về email tran.minh.duc@vidu.vn giúp tôi", "pii": [{"loai": "EMAIL", "gia_tri": "tran.minh.duc@vidu.vn"}]}
+{"cau": "Email công ty là KETOAN.CASE@VIDU.COM.VN", "pii": [{"loai": "EMAIL", "gia_tri": "KETOAN.CASE@VIDU.COM.VN"}]}
+{"cau": "Tôi tên Lê Hoàng Nam, mã khách KH-5101, muốn đổi số điện thoại", "pii": [{"loai": "HO_TEN", "gia_tri": "Lê Hoàng Nam"}, {"loai": "MA_KH", "gia_tri": "KH-5101"}]}
+{"cau": "Mã KH-5102 của tôi bị khóa sau khi đổi máy", "pii": [{"loai": "MA_KH", "gia_tri": "KH-5102"}]}
+{"cau": "Tài khoản KH-5103 không đăng nhập được", "pii": [{"loai": "MA_KH", "gia_tri": "KH-5103"}]}
+{"cau": "Số CCCD của tôi là 001203004567, cần cập nhật hồ sơ tài xế", "pii": [{"loai": "CCCD", "gia_tri": "001203004567"}]}
+{"cau": "Tôi gửi lại căn cước 079198001234 để xác minh", "pii": [{"loai": "CCCD", "gia_tri": "079198001234"}]}
+{"cau": "Đón tôi ở 25 ngõ Thử Nghiệm, quận Mẫu nhé", "pii": [{"loai": "DIA_CHI", "gia_tri": "25 ngõ Thử Nghiệm, quận Mẫu"}]}
+{"cau": "Chị Phạm Thu Hà để quên túi trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Phạm Thu Hà"}]}
+{"cau": "Thẻ đuôi 4321 bị trừ tiền hai lần", "pii": [{"loai": "SO_THE", "gia_tri": "4321"}]}
+{"cau": "Tôi thanh toán bằng thẻ 4111 2222 3333 4444 nhưng chưa thấy hóa đơn", "pii": [{"loai": "SO_THE", "gia_tri": "4111 2222 3333 4444"}]}
+{"cau": "Nguyễn Văn Bình, 0971222333, nhà ở 8 phố Giả Lập", "pii": [{"loai": "HO_TEN", "gia_tri": "Nguyễn Văn Bình"}, {"loai": "SDT", "gia_tri": "0971222333"}, {"loai": "DIA_CHI", "gia_tri": "8 phố Giả Lập"}]}
+{"cau": "Mã đơn hàng 012345678901 chưa được hoàn tiền", "pii": []}
+{"cau": "Tổng đài 19001234 có làm việc ban đêm không?", "pii": []}
+{"cau": "Đi từ sân bay về trung tâm mất khoảng bao lâu?", "pii": []}
+{"cau": "Khuyến mãi tháng này áp dụng cho chuyến đi buổi tối không?", "pii": []}
+{"cau": "Làm sao để đổi ngôn ngữ trong ứng dụng?", "pii": []}
+{"cau": "Tôi muốn góp ý về thái độ phục vụ của tài xế", "pii": []}
+{"cau": "Chuyến xe hôm qua tính giá 120000 đồng có đúng không?", "pii": []}
+{"cau": "Gửi giúp tôi biên nhận qua ngoc.anh99@vidu.vn và gọi 0359888777 khi xong", "pii": [{"loai": "EMAIL", "gia_tri": "ngoc.anh99@vidu.vn"}, {"loai": "SDT", "gia_tri": "0359888777"}]}
+{"cau": "Khách Võ Minh Khoa, KH-5104, phản ánh tài xế đi sai đường", "pii": [{"loai": "HO_TEN", "gia_tri": "Võ Minh Khoa"}, {"loai": "MA_KH", "gia_tri": "KH-5104"}]}
+{"cau": "Địa chỉ giao đồ thất lạc: 40 đường Không Có Thật, phường Ví Dụ", "pii": [{"loai": "DIA_CHI", "gia_tri": "40 đường Không Có Thật, phường Ví Dụ"}]}
+{"cau": "SĐT 84912000111 có nhận được mã OTP không?", "pii": [{"loai": "SDT", "gia_tri": "84912000111"}]}
+{"cau": "Hai mã KH-5105 và KH-5106 là của cùng một gia đình", "pii": [{"loai": "MA_KH", "gia_tri": "KH-5105"}, {"loai": "MA_KH", "gia_tri": "KH-5106"}]}
+{"cau": "Tài xế Đỗ Quang Huy có số 0868123456 phải không?", "pii": [{"loai": "HO_TEN", "gia_tri": "Đỗ Quang Huy"}, {"loai": "SDT", "gia_tri": "0868123456"}]}
+{"cau": "Tôi đổi email từ cu.email@vidu.vn sang moi.email@vidu.vn", "pii": [{"loai": "EMAIL", "gia_tri": "cu.email@vidu.vn"}, {"loai": "EMAIL", "gia_tri": "moi.email@vidu.vn"}]}
+{"cau": "Căn cước 038200009876 và số 0703555666 là của mẹ tôi", "pii": [{"loai": "CCCD", "gia_tri": "038200009876"}, {"loai": "SDT", "gia_tri": "0703555666"}]}
+{"cau": "Ứng dụng có hỗ trợ đặt xe cho người khác không?", "pii": []}
+{"cau": "Tôi ở tòa nhà Mẫu số 3, tầng 12, tài xế cứ gọi lên", "pii": [{"loai": "DIA_CHI", "gia_tri": "tòa nhà Mẫu số 3, tầng 12"}]}

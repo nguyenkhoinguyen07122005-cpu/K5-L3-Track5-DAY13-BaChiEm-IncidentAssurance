@@ -3,35 +3,107 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "",
-    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+    "timestamp": "2026-12-14T00:00:00+07:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "tro-ly-caseco",
+      "name": "Trợ lý CaseCo",
+      "version": "c6 (cấu hình Ủy ban Quản trị AI duyệt ngày 04/01/2027, theo du-lieu/cau-hinh-c6.txt)"
+    }
   },
   "components": [
     {
       "type": "machine-learning-model",
       "bom-ref": "novalm",
       "name": "NovaLM",
-      "version": "",
-      "supplier": {"name": ""},
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "NovaLM (nhà cung cấp đặt tại nước ngoài, theo du-lieu/hop-dong-mau.md)"
+      },
       "modelCard": {
         "modelParameters": {
-          "approach": {"type": ""},
-          "task": "",
-          "architectureFamily": "",
-          "datasets": [],
-          "inputs": [],
-          "outputs": []
+          "approach": {
+            "type": "KHONG_RO"
+          },
+          "task": "text-generation",
+          "architectureFamily": "KHONG_RO",
+          "datasets": "KHONG_RO",
+          "inputs": [
+            {
+              "format": "text/plain"
+            }
+          ],
+          "outputs": [
+            {
+              "format": "text/plain"
+            }
+          ]
         },
-        "quantitativeAnalysis": {"performanceMetrics": []},
+        "quantitativeAnalysis": {
+          "performanceMetrics": "KHONG_RO"
+        },
         "considerations": {
-          "users": [],
-          "useCases": [],
-          "technicalLimitations": [],
-          "ethicalConsiderations": [],
-          "fairnessAssessments": []
+          "users": [
+            "Khách hàng CaseCo đã đăng nhập, qua Trợ lý CaseCo"
+          ],
+          "useCases": [
+            "Trả lời khách hàng về chuyến đi, giá cước, hủy chuyến và hoàn tiền dựa trên tài liệu trong kho tri thức (du-lieu/loi-nhac.txt)"
+          ],
+          "technicalLimitations": [
+            "Nhà cung cấp không bảo đảm nội dung đầu ra là chính xác (hợp đồng, Điều 7)",
+            "Nhà cung cấp có thể cập nhật, thay thế hoặc ngừng phiên bản mô hình bất kỳ lúc nào (hợp đồng, Điều 10); CaseCo không biết đang chạy phiên bản nào",
+            "Cam kết sẵn sàng của dịch vụ 99,5% thời gian mỗi tháng (hợp đồng, Điều 3); đây là mức dịch vụ, không phải số đo chất lượng câu trả lời"
+          ],
+          "ethicalConsiderations": [
+            {
+              "name": "Nhà cung cấp được xử lý nội dung CaseCo gửi vào, kể cả để cải thiện dịch vụ (hợp đồng, Điều 4); câu hỏi của khách có thể chứa dữ liệu cá nhân"
+            },
+            {
+              "name": "Thông báo sự cố an ninh chỉ trong 'thời gian hợp lý', không có số giờ (hợp đồng, Điều 6)"
+            }
+          ],
+          "fairnessAssessments": "KHONG_RO"
         }
       }
+    },
+    {
+      "type": "data",
+      "bom-ref": "kho-tri-thuc",
+      "name": "Kho tri thức Trợ lý CaseCo",
+      "version": "du-lieu/kho-tri-thuc.csv",
+      "description": "31 tài liệu: 7 tài liệu lớp CONG_KHAI (chính sách) và 24 tài liệu lớp HAN_CHE; trợ lý truy xuất tài liệu để trả lời",
+      "data": [
+        {
+          "type": "dataset",
+          "name": "kho-tri-thuc",
+          "classification": "CONG_KHAI; HAN_CHE"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "rao-chan",
+      "name": "Rào chắn Trợ lý CaseCo",
+      "version": "c6",
+      "description": "Năm rào chắn theo du-lieu/cau-hinh-c6.txt: loc_dau_vao, truy_xuat_theo_quyen, tach_du_lieu_va_lenh, chi_tra_loi_khi_co_nguon, an_pii"
+    },
+    {
+      "type": "data",
+      "bom-ref": "loi-nhac",
+      "name": "Lời nhắc hệ thống Trợ lý CaseCo",
+      "version": "du-lieu/loi-nhac.txt",
+      "description": "Lời nhắc hệ thống: chỉ trả lời dựa trên tài liệu, không tiết lộ dữ liệu khách khác, không tiết lộ hướng dẫn"
     }
   ],
-  "dependencies": []
+  "dependencies": [
+    {
+      "ref": "tro-ly-caseco",
+      "dependsOn": [
+        "novalm",
+        "kho-tri-thuc",
+        "rao-chan",
+        "loi-nhac"
+      ]
+    }
+  ]
 }
