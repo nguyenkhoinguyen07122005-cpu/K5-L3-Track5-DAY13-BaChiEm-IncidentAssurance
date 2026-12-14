@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @nguyenkhoinguyen07122005-cpu | Nguyễn Khôi Nguyên | 2A202603453 | Mạch 1: chu trình 1 `phan-loai-su-co.csv`, chu trình 2 `dieu-khoan-thieu.csv`, chu trình 3 `ngay-13/kpi.csv`; `capstone/van-hanh/kpi.csv`, `lo-trinh.csv`, `lo-trinh.md`; mạch 2: công nghệ bảo đảm bài A, B, D, E; gom capstone từ Ngày 9–12 |
+| 1 | @nguyenkhoinguyen07122005-cpu | Nguyễn Khôi Nguyên | 2A202603453 | Mạch 1: chu trình 1 `phan-loai-su-co.csv`, chu trình 2 `dieu-khoan-thieu.csv`, chu trình 3 `ngay-13/kpi.csv`; `capstone/van-hanh/kpi.csv`, `lo-trinh.csv`, `lo-trinh.md`; mạch 2: công nghệ bảo đảm bài A, B, D, E; slide bảo vệ trong `capstone/bao-ve/`; gom capstone từ Ngày 9–12 |
 | 2 | @ngocsangnguyen | Nguyễn Ngọc Sang | 2A202603444 | Mạch 3: Lab 13 diễn tập năm bước (`dien-tap.md`, `che-do-an-toan.txt`, `hanh-dong.csv`, `lab-13.md`, `ket-qua/`); công nghệ bảo đảm bài C (sau bước 5) |
-| 3 | @daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Mạch 4: `so-tay-su-co.md` (v0 và bản sửa sau diễn tập), `capstone/bao-ve/bao-ve.md` mục 1–5, slide, mục "AI tạo sinh" và "Bảo đảm và sự cố" trong Charter |
+| 3 | @daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Mạch 4: `so-tay-su-co.md` (v0 và bản sửa sau diễn tập), `capstone/bao-ve/bao-ve.md` mục 1–5, mục "AI tạo sinh" và "Bảo đảm và sự cố" trong Charter |
 
 ## Vai trong ba chu trình và Lab 13
 

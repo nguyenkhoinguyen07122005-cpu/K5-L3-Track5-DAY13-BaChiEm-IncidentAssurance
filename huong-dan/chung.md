@@ -26,9 +26,9 @@ Lưu ý cho mục "ba chỗ không khớp": ở fork Ngày 11 và 12, `danh-muc-
 | Mạch | Người | Việc | Kiểm |
 |---:|---|---|---|
 | 1 | Nguyên (làm trước) | Chu trình 3 `ngay-13/kpi.csv` · `capstone/van-hanh/kpi.csv` (8–10 chỉ số, ≥ 4 nhóm) · `lo-trinh.csv`, `lo-trinh.md` · chu trình 1 `phan-loai-su-co.csv` · chu trình 2 `dieu-khoan-thieu.csv` | `kiem_kpi.py`, `kiem_bao_dam.py`, `kiem_phan_loai.py`, `kiem_hop_dong.py` |
-| 2 | Nguyên (sau mạch 1) | Công nghệ bảo đảm bài A, B, D, E trong `cong-nghe/`, dòng A, B, D, E của `ngay-13/cong-nghe.csv` | `python cong-nghe/kiem_cong_nghe.py` |
+| 2 | Nguyên (sau mạch 1) | Slide bảo vệ v1 trong `capstone/bao-ve/` (trước 12:00 ngày học) · công nghệ bảo đảm bài A, B, D, E trong `cong-nghe/`, dòng A, B, D, E của `ngay-13/cong-nghe.csv` | `python cong-nghe/kiem_cong_nghe.py` |
 | 3 | Sang (khi rảnh) | Lab 13 diễn tập năm bước theo bảng trong `README.md`: `dien-tap.md`, `che-do-an-toan.txt`, `hanh-dong.csv`, `lab-13.md`, đẩy cả `ket-qua/`. Xong bước 5 thì làm bài C công nghệ (`cau-tan-cong.json`, `kiem_hoi_quy.py`, dòng C) | `kiem_chan.py`, `kiem_dien_tap.py`, `py -3.13 -m labkit` |
-| 4 | Phương (khi rảnh) | `capstone/van-hanh/so-tay-su-co.md` (v0, rồi sửa sau khi Sang xong diễn tập) · `capstone/bao-ve/bao-ve.md` mục 1–5 · slide trong `capstone/bao-ve/` · Charter mục "AI tạo sinh" (chép từ Ngày 12 khi xong) và "Bảo đảm và sự cố" | `kiem_bao_dam.py`, `py -3.13 -m labkit --truoc-buoi`, `--capstone` |
+| 4 | Phương (khi rảnh) | `capstone/van-hanh/so-tay-su-co.md` (v0, rồi sửa sau khi Sang xong diễn tập) · `capstone/bao-ve/bao-ve.md` mục 1–5 · Charter mục "AI tạo sinh" (chép từ Ngày 12 khi xong) và "Bảo đảm và sự cố" | `kiem_bao_dam.py`, `py -3.13 -m labkit --truoc-buoi`, `--capstone` |
 
 Vai diễn tập và người nói khi bảo vệ ghi ở `TEAM.md`; nhóm đổi được.
 
