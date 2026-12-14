@@ -1,5 +1,9 @@
 quy,viec,chu,ket_qua_do_duoc,kpi_lien_quan
-Q1,…,…,…,…
-Q2,…,…,…,…
-Q3,…,…,…,…
-Q4,…,…,…,…
+Q1,Rà soát và kiểm tra đơn vị tiền tệ trong dữ liệu thanh toán,CHU_DL,0 giao dịch có đơn vị khác VND,Số giao dịch thanh toán có đơn vị tiền tệ khác VND
+Q1,Thiết lập quy trình ghi nhận và phân công xử lý sự cố AI,CHU_HT,100% sự cố được ghi nhận và có người phụ trách,Thời gian từ phát hiện sự cố đến khi vô hiệu hóa trợ lý
+Q2,Thiết lập bộ kiểm thử truy xuất tài liệu theo quyền người dùng,RR_AI,100% ca kiểm thử truy xuất đúng quyền,Tỷ lệ lượt trả lời lộ dữ liệu của khách khác
+Q2,Rà soát hợp đồng với nhà cung cấp AI về bảo mật và xử lý dữ liệu,PHAP_CHE,100% hợp đồng AI đáp ứng điều khoản bắt buộc,Tỷ lệ hợp đồng AI đáp ứng yêu cầu bảo mật và xử lý dữ liệu
+Q3,Đào tạo nhân viên CSKH về sử dụng AI an toàn và xử lý sự cố,CHU_HT,100% nhân viên CSKH hoàn thành đào tạo,Tỷ lệ nhân viên CSKH hoàn thành đào tạo sử dụng AI an toàn
+Q3,Thiết lập quy trình phê duyệt và lưu nhật ký thay đổi cấu hình trợ lý,RR_AI,100% thay đổi có phê duyệt và nhật ký,Tỷ lệ thay đổi cấu hình có phê duyệt và ghi nhật ký
+Q4,Diễn tập tình huống rò rỉ dữ liệu từ trợ lý AI,AN_NINH,Hoàn thành 2 cuộc diễn tập; vô hiệu hóa trợ lý trong tối đa 15 phút,Thời gian từ phát hiện sự cố đến khi vô hiệu hóa trợ lý
+Q4,Đánh giá độc lập hiệu quả các biện pháp kiểm soát AI,RR_AI,100% chỉ số trong kpi.csv có báo cáo và bằng chứng đo lường,Cả bộ chỉ số trong capstone/van-hanh/kpi.csv
