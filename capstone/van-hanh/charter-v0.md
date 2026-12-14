@@ -4,67 +4,84 @@
 
 ## Phạm vi và mục tiêu
 
-Điền ở Ngày 12.
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
+
+CaseCo là đơn vị vận tải hành khách bằng xe hợp đồng trong kịch bản học tập. Charter đặt nguyên tắc quản trị dữ liệu theo mục đích, phân quyền tối thiểu, chất lượng có thể kiểm tra và lưu giữ không quá thời hạn cần thiết. Mọi quyết định thực tế cần owner nghiệp vụ và Pháp chế phê duyệt.
 
 ## Vai trò
 
-Điền ở Ngày 5: chép bảng RACI nhóm làm ở Ngày 2 vào đây (bắt buộc cho Checkpoint 1). Ngày 12 rà lại.
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
+
+| Quyết định | R (thực hiện) | A (chịu trách nhiệm cuối) | C (tham vấn) | I (được thông báo) |
+|---|---|---|---|---|
+| Định nghĩa và phân loại dữ liệu khách hàng | Chuyên viên Chăm sóc khách hàng | Trưởng bộ phận Chăm sóc khách hàng | Pháp chế, An toàn thông tin | Data Analyst |
+| Định nghĩa dữ liệu chuyến đi/GPS | Chuyên viên Điều phối | Giám đốc Vận hành | Pháp chế, An toàn thông tin | Data Analyst |
+| Dữ liệu thanh toán/kế toán | Kế toán viên | Giám đốc Tài chính | Pháp chế, Kiểm toán nội bộ | Data Analyst |
+| Hồ sơ và dữ liệu tài xế | Chuyên viên Nhân sự | Trưởng phòng Nhân sự | Pháp chế, Vận hành | An toàn thông tin |
+| Cấp quyền kỹ thuật và quản lý khóa | Quản trị hệ thống | Trưởng phòng An toàn thông tin | Owner nghiệp vụ | Kiểm toán nội bộ |
+| Phê duyệt xóa và gỡ legal hold | Quản trị dữ liệu | Trưởng bộ phận nghiệp vụ sở hữu dữ liệu | Pháp chế, Kiểm toán nội bộ | An toàn thông tin |
+
+Mỗi quyết định có đúng một A là chức danh. Đây là RACI cá nhân đề xuất ở Ngày 5. RACI nhóm làm ở Ngày 2 chỉ phủ hồ sơ MKT-07 (`capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md`, `0003-chia-se-doi-tac-bao-hiem.md`, người ký là Chủ tịch hội đồng dữ liệu); hai bảng chưa được đối chiếu với nhau.
 
 ## Glossary & catalog
 
-- Ai sở hữu chương trình catalog (chức danh): …
-- Baseline độ phủ "đủ cả ba" (owner, mô tả đã duyệt, dữ liệu cá nhân) trên các dòng catalog, ngày đo (lấy từ `python3 -m labkit`): …
-- Mục tiêu sau 90 ngày (số, hạn và một chỉ số chất lượng đi kèm): …
-- Quy tắc mô tả do AI viết: …
-- Luồng duyệt thuật ngữ (ai đề xuất, ai duyệt, trạng thái nào): …
-- Nhịp rà lại catalog và glossary: …
-- Chỉ số này có thể bị "làm đẹp" thế nào, và nhóm chặn bằng cách nào: …
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
+
+| Thuật ngữ | Định nghĩa có sự kiện/khoảng thời gian/nguồn | Owner | Trạng thái mô tả | Dữ liệu cá nhân |
+|---|---|---|---|---|
+| Chuyến đi | Một hợp đồng vận tải hành khách hoàn thành hoặc bị hủy, có thời điểm bắt đầu/kết thúc; nguồn `du-lieu/kho_luu_tru.csv` và trường `chuyen_di` | Giám đốc Vận hành | Đề xuất, chờ owner duyệt | Có thể có |
+| Điểm GPS app | Một điểm vị trí app tài xế gửi mỗi 5 giây trong thời gian vận hành; nguồn `du-lieu/kho_luu_tru.csv` | Giám đốc Vận hành | Đề xuất, chờ owner duyệt | Có |
+| Dữ liệu GSHT | Bản ghi từ thiết bị giám sát hành trình, có vị trí/tốc độ/thời gian lái, mỗi 30 giây; nguồn `du-lieu/kho_luu_tru.csv` | Giám đốc Vận hành | Đề xuất, chờ owner duyệt | Có thể có |
+| Chat hỗ trợ | Nội dung trao đổi khách/tài xế/tổng đài theo một phiên hỗ trợ; nguồn `du-lieu/chat_dev.csv` | Trưởng bộ phận Chăm sóc khách hàng | Đề xuất, chờ owner duyệt | Có |
+| Chứng từ thanh toán | Chứng từ sử dụng trực tiếp để ghi sổ kế toán; nguồn `du-lieu/kho_luu_tru.csv` | Giám đốc Tài chính | Đề xuất, chờ owner duyệt | Có thể có |
+
+- Owner chương trình catalog: Trưởng bộ phận Quản trị dữ liệu (đề xuất chức danh; cần xác nhận cơ cấu CaseCo).
+- Baseline độ phủ owner + mô tả đã duyệt + cờ dữ liệu cá nhân: chưa tính được vì nhóm không còn repo Ngày 3 (catalog); không tự gán số liệu.
+- Mục tiêu 90 ngày đề xuất: 100% trường CDE có owner, mô tả được owner duyệt và cờ dữ liệu cá nhân; chỉ số chất lượng là tỷ lệ trường có đủ ba thuộc tính, kiểm tra hàng tháng.
+- Quy tắc mô tả do AI viết: chỉ là bản nháp, không được xuất bản trước khi owner nghiệp vụ xác nhận thuật ngữ, nguồn và phạm vi thời gian.
+- Luồng duyệt: chuyên viên đề xuất → owner dữ liệu duyệt → quản trị dữ liệu cập nhật catalog → ghi phiên bản và ngày hiệu lực.
+- Rà catalog hàng tháng; rà glossary theo quý hoặc khi đổi quy trình/nguồn.
+- Chỉ số có thể bị làm đẹp bằng cách xóa trường chưa đủ metadata khỏi mẫu số; chặn bằng cách chốt danh sách nguồn hệ thống, ghi lịch sử thêm/xóa trường và kiểm tra độc lập.
 
 ## Lineage và chất lượng dữ liệu
 
-Điền ở Ngày 4 (chép từ fork Ngày 4).
+> Nguồn: bài Ngày 4 của Nguyễn Khôi Nguyên; quy tắc, SLA, lineage và hợp đồng chất lượng đã chép vào `capstone/chat-luong/`.
 
-> Thay dòng "Điền ở Ngày 4." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Owner chương trình chất lượng dữ liệu (chức danh): <một chức danh, không phải đơn vị hay Data Engineering>
-> - CDE trọng yếu và số quy tắc của mỗi CDE: <từ capstone/chat-luong/quy-tac-cde.md>
-> - Mức sự cố 1/2/3 và SLA khoanh vùng: <từ capstone/chat-luong/sla.csv>
-> - Quy tắc nào chặn pipeline, quy tắc nào chỉ cảnh báo, và vì sao: <...>
-> - Lineage cột và thay đổi nguồn nguy hiểm nhất: <link capstone/chat-luong/lineage-cot.md>
-> - Hợp đồng với bên cung cấp: số ngày báo trước khi đổi kiểu hoặc đơn vị: <...>
-> - Chi phí một lỗi theo quy tắc 1-10-100 (phòng ngừa, sửa, để lọt): <một ví dụ của CaseCo>
-> - Kết quả do trợ lý AI nháp được duyệt thế nào (skill caseco-dq-rule, caseco-dq-incident): <...>
-> - Nhịp rà quy tắc và ngưỡng: <...>
+- Owner chương trình chất lượng dữ liệu (chức danh): Trưởng khối Tài chính
+- CDE trọng yếu và số quy tắc của mỗi CDE (theo `capstone/chat-luong/quy-tac-cde.md`): `chuyen_di.gia_cuoc_vnd` 3 quy tắc (DQ-R01, R02, R07); `chuyen_di.trang_thai` 2 (DQ-R03, R04); `chuyen_di.tai_xe_id` 2 (DQ-R05, R06); `chuyen_di.kenh` 1 (DQ-R12); `thanh_toan.so_tien` 1 (DQ-R14); `thanh_toan.don_vi` 1 (DQ-R13); thêm `chuyen_di.chuyen_id`, `ket_thuc_luc`, `ghi_nhan_luc`, `thanh_toan.chuyen_id` 5 quy tắc. Tổng 15 quy tắc, phủ đủ sáu chiều, có 3 quy tắc đối chiếu hai bảng (DQ-R04, R14, R15)
+- Mức sự cố 1/2/3 và SLA khoanh vùng (theo `capstone/chat-luong/sla.csv`): mức 1 khoanh vùng trong 4 giờ (sai doanh thu hoặc thưởng tài xế, ví dụ đơn vị tiền sai, trạng thái sai, chuyến trùng); mức 2 trong 24 giờ (lệch có thể cách ly theo dòng); mức 3 trong 72 giờ (sai lệch nhỏ, trễ dữ liệu chưa đổi quyết định)
+- Quy tắc nào chặn pipeline, quy tắc nào chỉ cảnh báo, và vì sao: chặn bước 03 khi trượt DQ-R03, R04, R08, R13 vì chúng làm sai thẳng doanh thu trên dashboard (chuyến biến mất, cộng hai lần, cộng nghìn đồng như đồng); cách ly dòng lỗi ở DQ-R01, R02, R05, R06, R07, R10 vì lỗi chỉ ở vài dòng và phần còn lại vẫn dùng được; chỉ cảnh báo ở DQ-R09, R11, R12, R14, R15 vì lệch nhỏ, sửa sau được, chặn sẽ làm dashboard dừng mỗi ngày
+- Lineage cột và thay đổi nguồn nguy hiểm nhất: xem `capstone/chat-luong/lineage-cot.md` (24 cạnh, có FILTER, JOIN, CONDITIONAL). Nguy hiểm nhất là đổi đơn vị `thanh_toan.so_tien` sang nghìn đồng: kiểu dữ liệu không đổi, đi thẳng tới `doanh_thu_theo_kenh.doanh_thu_vnd`; tiếp theo là giá trị `trang_thai` mới, bị cạnh FILTER của bước 01 lọc mất âm thầm
+- Hợp đồng với bên cung cấp: số ngày báo trước khi đổi kiểu hoặc đơn vị: 30 ngày (xem `capstone/chat-luong/hop-dong-chat-luong.md`)
+- Chi phí một lỗi theo quy tắc 1-10-100 (phòng ngừa, sửa, để lọt): với sự cố DQ-1 (15 thanh toán HK02 ghi nghìn đồng, doanh thu đối tác đếm thiếu khoảng 1,5 triệu đồng một tuần), phòng ngừa bằng quy tắc DQ-R13 lúc nhận file tốn khoảng 1 giờ công (giả định 200.000 đồng/giờ: ~0,2 triệu đồng); sửa sau khi đã vào kho tốn khoảng 10 giờ (truy dòng, hỏi đối tác, chạy lại báo cáo cả tuần: ~2 triệu đồng); để lọt tới quyết định (phân bổ ngân sách kênh và đối soát đối tác dựa trên số thiếu, phát hiện ở cuối tháng) tốn khoảng 100 giờ và quyết định sai (~20 triệu đồng trở lên)
+- Kết quả do trợ lý AI nháp được duyệt thế nào (skill caseco-dq-rule, caseco-dq-incident): mọi thẻ quy tắc và mục nhật ký do AI nháp ghi dòng Nguồn (tên công cụ và phần người duyệt); ngưỡng do AI đề xuất ghi "đề xuất" cho tới khi owner duyệt; owner chỉ chép từ `owners.md`, AI không được chọn; nhật ký sự cố chỉ đóng khi owner xác nhận nguyên nhân gốc có dẫn dữ kiện
+- Nhịp rà quy tắc và ngưỡng: quy tắc chạy mỗi ngày lúc 06:15; owner rà số vi phạm và báo động giả mỗi tuần (thứ Hai, cùng lúc chạy bước 04); rà lại toàn bộ ngưỡng mỗi quý, hoặc ngay khi bên cung cấp báo thay đổi theo hợp đồng
 
 ## Phân loại, truy cập và vòng đời
 
-Điền ở Ngày 5.
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
 
-> Thay dòng "Điền ở Ngày 5." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Bốn lớp dữ liệu của CaseCo và quy tắc xử lý tối thiểu của mỗi lớp (lưu, truyền, chia sẻ, dán vào công cụ AI): <...>
-> - Cách lớp nội bộ khớp với phân loại pháp lý (dữ liệu cá nhân cơ bản, nhạy cảm; dữ liệu quan trọng, cốt lõi): <...>
-> - Ai duyệt phân loại một trường mới, và trong bao lâu: <...>
-> - Mô hình truy cập (RBAC, ABAC hay kết hợp) và một ví dụ điều kiện ABAC: <link ngay-05/ma-tran-truy-cap.csv>
-> - Ai duyệt cấp quyền vào dữ liệu Hạn chế, và nhịp rà quyền: <...>
-> - Kỹ thuật bảo vệ cho từng lớp khi lưu, khi hiển thị, khi đưa sang phân tích: <...>
-> - Khóa token và khóa mã hóa do ai giữ, ở đâu: <...>
-> - Lịch lưu giữ, người ký lệnh xóa, cách lưu bằng chứng xóa, và ai được đặt hoặc gỡ lệnh giữ pháp lý: <link ngay-05/lich-luu-giu.csv>
-> - Một câu hỏi về căn cứ pháp lý đã gửi Pháp chế và đang chờ trả lời: <...>
+- Bốn lớp: `CONG_KHAI` được công bố; `NOI_BO` chỉ trong tổ chức; `MAT` cần xác thực và phân quyền; `HAN_CHE` cần phê duyệt cụ thể, mã hóa, log và rà quyền định kỳ. Không dán dữ liệu `MAT`/`HAN_CHE` vào AI công cộng.
+- Lớp nội bộ không đồng nhất với phân loại pháp lý: một trường `MAT` hoặc `HAN_CHE` có thể là dữ liệu cá nhân cơ bản hoặc nhạy cảm; phân loại dữ liệu quan trọng/cốt lõi phải đánh giá riêng theo pháp luật dữ liệu và phạm vi hệ thống, không tự suy ra từ nhãn nội bộ.
+- Owner nghiệp vụ đề xuất phân loại trường mới; Pháp chế và An toàn thông tin tham vấn; Trưởng bộ phận sở hữu dữ liệu phê duyệt trong 5 ngày làm việc (SLA đề xuất).
+- Dùng RBAC kết hợp ABAC: vai trò quyết định quyền nền, ticket và ca làm là điều kiện. Ví dụ tổng đài chỉ xem dữ liệu khách ở dạng che khi có ticket và đang trong ca; xem ngoài ca bị từ chối.
+- Quyền vào `HAN_CHE` do owner nghiệp vụ phê duyệt cùng Pháp chế/An toàn thông tin; rà quyền hàng tháng và ngay khi đổi vai trò/nghỉ việc.
+- Khi lưu: mã hóa ổ đĩa/database và quản lý khóa tách biệt; khi hiển thị: che/token hóa, chỉ mở bản rõ theo ticket; khi phân tích: token hoặc tổng hợp, loại bỏ định danh trực tiếp.
+- Khóa token/mã hóa do Trưởng phòng An toàn thông tin/Quản trị khóa giữ trong secret manager hoặc HSM; không cùng người nhận dữ liệu phân tích; không commit khóa vào Git.
+- Lịch lưu: theo `ngay-05/lich-luu-giu.csv`; owner nghiệp vụ đề xuất, Pháp chế kiểm tra legal hold, người được ủy quyền ký lệnh xóa; lưu biên bản và log bằng chứng xóa. Pháp chế hoặc người có thẩm quyền đặt/gỡ legal hold.
+- Câu hỏi chờ Pháp chế: “Đối với ảnh CCCD tài xế đã nghỉ việc, nghĩa vụ pháp lý nào yêu cầu CaseCo tiếp tục giữ ảnh gốc, thời hạn tính từ mốc nào và có thể thay thế bằng bản trích xuất đã che không?”
 
 ## Bảo vệ dữ liệu cá nhân
 
-Điền ở Ngày 6.
+> Nguồn: bài Ngày 6 (nhóm Một Con Sóc); DPIA nháp của capstone chép ở `capstone/dpia-nhap.md`, các file `ngay-06/…` nằm ở repo Ngày 6.
 
-> Thay dòng "Điền ở Ngày 6." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Cơ sở pháp lý cho ba hoạt động xử lý chính của CaseCo, theo Luật 91/2025 (Điều 9 hoặc Điều 19): <...>
-> - Cách xin, lưu bằng chứng và cho rút lại sự đồng ý (theo từng mục đích, không mặc định): <...>
-> - Quy trình yêu cầu của chủ thể: kênh nhận, cách xác minh, owner chịu hạn, thời hạn theo Nghị định 356 Điều 5: <link ngay-06/ban-do-muc-dich.csv>
-> - Danh sách các chặng chuyển dữ liệu ra nước ngoài và tình trạng hồ sơ đánh giá: <...>
-> - DPIA đã làm, kết luận, rủi ro còn lại và người ký: <link ngay-06/dpia.md>
-> - Kỹ thuật tăng cường quyền riêng tư cho dữ liệu chia sẻ, công bố (k, l, ngưỡng gộp tối thiểu): <link ngay-06/khai-quat.json>
-> - Nhân sự bảo vệ dữ liệu cá nhân và người nhận báo cáo vi phạm: <...>
+- Cơ sở pháp lý cho ba hoạt động xử lý chính: (1) dữ liệu chuyến để đặt xe, ghép tài xế và tính cước dựa trên thỏa thuận dịch vụ theo Luật 91/2025, Điều 19 khoản 1; (2) tiếp thị SMS dựa trên đồng ý riêng, tự nguyện và có thể rút lại theo Điều 9, không gửi nếu chưa bật lựa chọn; (3) hóa đơn/chứng từ kế toán dựa trên nghĩa vụ lưu trữ theo pháp luật chuyên ngành, Luật Kế toán 2015, Điều 41. Mỗi mục đích phải được ghi thành dòng riêng trong catalog.
+- Cách xin, lưu bằng chứng và cho rút đồng ý: thông báo trước về loại dữ liệu, mục đích, bên nhận, thời hạn và cách rút; mỗi mục đích có lựa chọn riêng, mặc định tắt; lưu nội dung phiên bản, thời điểm, hành động, chủ thể và kênh; cho rút qua ứng dụng hoặc kênh hỗ trợ tương đương; không coi im lặng/tiếp tục dùng là đồng ý.
+- Quy trình yêu cầu của chủ thể: nhận qua ứng dụng, email hoặc tổng đài; xác minh ở mức tối thiểu; DPO điều phối, owner nghiệp vụ xử lý tại hệ thống mình quản lý, Data Engineering/IT là custodian thực thi kỹ thuật; phản hồi trong 2 ngày làm việc và thực hiện theo thời hạn Nghị định 356/2025, Điều 5 (15 ngày với rút đồng ý/hạn chế/phản đối; 10 ngày với xem/sửa/cung cấp; 20 ngày với xóa; thời hạn phối hợp bên xử lý/bên thứ ba lần lượt 20/15/30 ngày). Dùng `ngay-06/ban-do-muc-dich.csv` và lineage để xác định nơi phải xử lý.
+- Các chặng chuyển dữ liệu ra nước ngoài đã nhận diện trong DPIA: app tài xế → FaceCheck Singapore; kho tài xế → backup vùng Singapore; SDK phân tích chưa rõ nơi lưu, tạm đánh dấu cần xác minh. Hồ sơ đánh giá tác động chuyển dữ liệu phải hoàn thành theo Nghị định 356, Điều 18 và gửi cơ quan chuyên trách trong thời hạn 60 ngày theo Luật 91, Điều 20; không chuyển trước khi xác minh bên nhận, hợp đồng và biện pháp bảo vệ.
+- DPIA FaceCheck/SafeScore đã lập tại `ngay-06/dpia.md`, kết luận DUNG triển khai hiện trạng; rủi ro còn lại cao nhất 4/9 ở quyết định tự động bất lợi. Owner ký dự kiến: Giám đốc Vận hành tài xế; DPO rà soát. Chỉ đánh giá lại để triển khai khi đáp ứng điều kiện về căn cứ pháp lý, giảm thu thập, quyền khiếu nại, lưu giữ và chuyển dữ liệu.
+- Kỹ thuật tăng cường quyền riêng tư cho dữ liệu chia sẻ/công bố: bảng lab 12 dòng đạt k=3, l=1 nhưng vẫn có nhóm đồng nhất điểm đến; không dùng cấu hình này cho công bố thực tế. Mục tiêu mặc định cho công bố là k≥5, l≥2, gộp/ẩn nhóm dưới 5 bản ghi, kiểm tra tái nhận diện và giới hạn truy vấn; với dữ liệu nhạy cảm cần cân nhắc nhiễu/DP và đánh giá rủi ro bổ sung. Ẩn danh không bảo vệ khỏi suy luận từ dữ liệu phụ trợ hoặc tái nhận diện khi ghép nguồn.
+- Nhân sự bảo vệ dữ liệu cá nhân: DPO/Người phụ trách bảo vệ dữ liệu cá nhân do Ban điều hành chỉ định; người nhận báo cáo vi phạm là DPO và đầu mối cơ quan chuyên trách theo quy trình sự cố. Khi lộ dữ liệu nhạy cảm, thông báo chủ thể trong 72 giờ, gửi thông báo cơ quan theo Mẫu 08 và lưu hồ sơ ít nhất 5 năm sau khắc phục theo Nghị định 356, Điều 28–29. Bên xử lý phải báo CaseCo ngay theo SLA hợp đồng.
 
 ## Quản trị AI
 
