@@ -4,13 +4,13 @@
 
 ## Phạm vi và mục tiêu
 
-> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file trong `ngay-05/` nằm ở repo Ngày 5, không chép sang đây.
 
 CaseCo là đơn vị vận tải hành khách bằng xe hợp đồng trong kịch bản học tập. Charter đặt nguyên tắc quản trị dữ liệu theo mục đích, phân quyền tối thiểu, chất lượng có thể kiểm tra và lưu giữ không quá thời hạn cần thiết. Mọi quyết định thực tế cần owner nghiệp vụ và Pháp chế phê duyệt.
 
 ## Vai trò
 
-> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file trong `ngay-05/` nằm ở repo Ngày 5, không chép sang đây.
 
 | Quyết định | R (thực hiện) | A (chịu trách nhiệm cuối) | C (tham vấn) | I (được thông báo) |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Mỗi quyết định có đúng một A là chức danh. Đây là RACI cá nh�
 
 ## Glossary & catalog
 
-> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file trong `ngay-05/` nằm ở repo Ngày 5, không chép sang đây.
 
 | Thuật ngữ | Định nghĩa có sự kiện/khoảng thời gian/nguồn | Owner | Trạng thái mô tả | Dữ liệu cá nhân |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Mỗi quyết định có đúng một A là chức danh. Đây là RACI cá nh�
 
 ## Phân loại, truy cập và vòng đời
 
-> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file `ngay-05/…` nằm ở repo Ngày 5, không chép sang đây.
+> Nguồn: bài Ngày 5 của Nguyễn Khôi Nguyên (bản cá nhân); các file trong `ngay-05/` nằm ở repo Ngày 5, không chép sang đây.
 
 - Bốn lớp: `CONG_KHAI` được công bố; `NOI_BO` chỉ trong tổ chức; `MAT` cần xác thực và phân quyền; `HAN_CHE` cần phê duyệt cụ thể, mã hóa, log và rà quyền định kỳ. Không dán dữ liệu `MAT`/`HAN_CHE` vào AI công cộng.
 - Lớp nội bộ không đồng nhất với phân loại pháp lý: một trường `MAT` hoặc `HAN_CHE` có thể là dữ liệu cá nhân cơ bản hoặc nhạy cảm; phân loại dữ liệu quan trọng/cốt lõi phải đánh giá riêng theo pháp luật dữ liệu và phạm vi hệ thống, không tự suy ra từ nhãn nội bộ.
@@ -73,7 +73,7 @@ Mỗi quyết định có đúng một A là chức danh. Đây là RACI cá nh�
 
 ## Bảo vệ dữ liệu cá nhân
 
-> Nguồn: bài Ngày 6 (nhóm Một Con Sóc); DPIA nháp của capstone chép ở `capstone/dpia-nhap.md`, các file `ngay-06/…` nằm ở repo Ngày 6.
+> Nguồn: bài Ngày 6 (nhóm Một Con Sóc); DPIA nháp của capstone chép ở `capstone/dpia-nhap.md`, các file trong `ngay-06/` nằm ở repo Ngày 6.
 
 - Cơ sở pháp lý cho ba hoạt động xử lý chính: (1) dữ liệu chuyến để đặt xe, ghép tài xế và tính cước dựa trên thỏa thuận dịch vụ theo Luật 91/2025, Điều 19 khoản 1; (2) tiếp thị SMS dựa trên đồng ý riêng, tự nguyện và có thể rút lại theo Điều 9, không gửi nếu chưa bật lựa chọn; (3) hóa đơn/chứng từ kế toán dựa trên nghĩa vụ lưu trữ theo pháp luật chuyên ngành, Luật Kế toán 2015, Điều 41. Mỗi mục đích phải được ghi thành dòng riêng trong catalog.
 - Cách xin, lưu bằng chứng và cho rút đồng ý: thông báo trước về loại dữ liệu, mục đích, bên nhận, thời hạn và cách rút; mỗi mục đích có lựa chọn riêng, mặc định tắt; lưu nội dung phiên bản, thời điểm, hành động, chủ thể và kênh; cho rút qua ứng dụng hoặc kênh hỗ trợ tương đương; không coi im lặng/tiếp tục dùng là đồng ý.
@@ -127,13 +127,6 @@ Mỗi quyết định có đúng một A là chức danh. Đây là RACI cá nh�
 - **Thư từ chối và kênh khiếu nại:** Bộ phận Tuyển dụng tài xế viết thư từ chối bằng lời thường: hai lý do chính, điều gì sẽ đổi kết quả, có AI tham gia gợi ý, và cách khiếu nại; gửi trong 3 ngày làm việc (Y2). Lý do nào không viết được cho ứng viên (như khu vực sống trong [thư H01232](https://github.com/nguyenkhoinguyen07122005-cpu/K5-L3-Track5-DAY10-BaChiEm-FairnessAudit/blob/main/ngay-10/thu-tu-choi.md)) phải báo Ủy ban, không giấu. Khiếu nại do một nhân viên tuyển dụng khác với người đã quyết định xem lại hồ sơ, Trưởng phòng Tuyển dụng tài xế chịu trách nhiệm trả lời trong 5 ngày làm việc (Y4); Phòng Rủi ro AI xem số khiếu nại theo nhóm hằng tháng.
 - **Model card:** Trưởng phòng Tuyển dụng tài xế sở hữu [model card DriverFast](../khung-ai/model-card.md); Nhóm Khoa học dữ liệu soạn phần kỹ thuật, Nhóm Kiểm định mô hình xác nhận số liệu khớp báo cáo kiểm định. Cập nhật mỗi phiên bản mới, mỗi lần kiểm định lại, khi đổi mục đích hay thị trường, và rà lại ít nhất mỗi năm; model card là bằng chứng EV-MC bắt buộc để Ủy ban xét hồ sơ cấp 3.
 
-> Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Chỉ số công bằng chính và ngưỡng cho hệ thống ra quyết định về người (tuyển dụng, thưởng, khóa tài khoản), và vì sao: <...>
-> - Thuộc tính được đo công bằng, và dữ liệu để đo được giữ ở đâu, ai được xem: <...>
-> - Ai chạy kiểm định công bằng, bao lâu một lần, kết quả gửi cho ai: <link ngay-10/kiem-dinh.md>
-> - Thư từ chối và kênh khiếu nại: ai viết, ai trả lời, trong bao lâu: <...>
-> - Model card: ai sở hữu, cập nhật khi nào: <link capstone/khung-ai/model-card.md>
 
 ## Vòng đời mô hình
 
