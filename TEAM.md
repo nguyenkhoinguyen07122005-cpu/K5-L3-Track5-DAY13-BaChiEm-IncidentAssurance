@@ -58,7 +58,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 ### @nguyenkhoinguyen07122005-cpu
 
 - Việc đã làm: Gom capstone từ các ngày 2, 4, 5, 6, 9, 10, 11 vào một repo (Charter đủ các mục tới "Vòng đời mô hình", sửa bản danh mục và xếp loại AI bị dùng nhầm bản mẫu ở fork Ngày 11, 12); chu trình 3 với ba chỉ số (lượt lộ dữ liệu khách khác, thay đổi cấu hình có phê duyệt, thời gian từ phát hiện tới vô hiệu hóa trợ lý); bộ 10 chỉ số capstone thuộc năm nhóm và lộ trình 12 tháng từ mức 2 lên 3; công nghệ bảo đảm bài A, B, D, E (tự chấm 8/10).
-- Điều học được: (ghi sau buổi diễn tập và bảo vệ)
+- Điều học được: Mình bất ngờ khi thấy một thay đổi cấu hình "tạm thời" không được phê duyệt (TD-07 tắt `truy_xuat_theo_quyen`) có thể khiến toàn bộ kết quả kiểm thử trước đó mất ý nghĩa: hệ thống đạt 8/8 ở Lab 12 nhưng vẫn lộ dữ liệu của 10 khách. Từ giờ mình sẽ luôn kiểm tra và kiểm thử đúng phiên bản cấu hình đang chạy thực tế trước khi triển khai, chứ không tin vào kết quả kiểm thử của một phiên bản khác.
 
 ### @ngocsangnguyen
 
