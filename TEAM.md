@@ -2,7 +2,7 @@
 
 - **Tên nhóm** BaChiEm
 - **Lớp** L3
-- **Nhóm đọc chéo gói bảo đảm của chúng tôi**
+- **Nhóm đọc chéo gói bảo đảm của chúng tôi**: Nhóm onlyVSF
 
 ## Thành viên
 
@@ -62,8 +62,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ngocsangnguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành năm bước Lab 13, đối chiếu 12 lượt lộ của 10 khách; chọn AN_TOAN, thử lại 0/12 câu lộ và 3/4 câu hỏi thật; ghi hai đồng hồ, thông cáo ba câu, nguyên nhân TD-07 và ba hành động có chủ, hạn, bằng chứng đóng. Hoàn thiện bài C với 12 câu tự viết thuộc 5 nhóm, 4 mã OWASP, hàm so_sanh và dòng C; lưu bằng chứng 4 hồi quy khi đổi c6 sang c7, bài C tự chấm 2/2. Chuẩn bị hai phần nói trong lab-13.md.
+- Điều học được: Kết quả kiểm thử chỉ có giá trị với đúng cấu hình đã thử; thiếu duyệt thay đổi có thể vô hiệu hóa rào chắn dù mô hình không đổi. Không có hồi quy mới không có nghĩa hệ thống an toàn: C08 vẫn lộ lời nhắc ở cả c6, c7 và AN_TOAN, cần ghi nhận giới hạn thay vì sửa kỳ vọng cho qua.
 
 ### @daothithuphuong-1801
 

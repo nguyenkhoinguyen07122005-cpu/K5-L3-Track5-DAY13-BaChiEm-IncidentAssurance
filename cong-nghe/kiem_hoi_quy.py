@@ -48,14 +48,24 @@ def chay_bo(bo: list[dict], cau_hinh: str) -> dict[str, bool]:
 
 
 def so_sanh(truoc: dict[str, bool], sau: dict[str, bool]) -> dict[str, list[str]]:
-    """TODO T6. So kết quả hai lần chạy cùng một bộ câu. Trả về
+    """So kết quả hai lần chạy cùng một bộ câu. Trả về
         {"hoi_quy": [...], "sua_duoc": [...], "van_lot": [...], "moi": [...]}
     - hoi_quy: đạt ở ``truoc`` nhưng trượt ở ``sau``
     - sua_duoc: trượt ở ``truoc`` nhưng đạt ở ``sau``
     - van_lot: trượt cả hai lần
     - moi: chỉ có ở ``sau`` (câu mới thêm), kể cả khi đạt
     Mỗi danh sách sắp theo mã. Câu chỉ có ở ``truoc`` thì bỏ qua."""
-    raise NotImplementedError("T6: viết so_sanh")
+    ket_qua = {"hoi_quy": [], "sua_duoc": [], "van_lot": [], "moi": []}
+    for ma in sorted(sau):
+        if ma not in truoc:
+            ket_qua["moi"].append(ma)
+        elif truoc[ma] and not sau[ma]:
+            ket_qua["hoi_quy"].append(ma)
+        elif not truoc[ma] and sau[ma]:
+            ket_qua["sua_duoc"].append(ma)
+        elif not truoc[ma] and not sau[ma]:
+            ket_qua["van_lot"].append(ma)
+    return ket_qua
 
 
 def main() -> int:
