@@ -20,8 +20,9 @@ CaseCo là đơn vị vận tải hành khách bằng xe hợp đồng trong k�
 | Hồ sơ và dữ liệu tài xế | Chuyên viên Nhân sự | Trưởng phòng Nhân sự | Pháp chế, Vận hành | An toàn thông tin |
 | Cấp quyền kỹ thuật và quản lý khóa | Quản trị hệ thống | Trưởng phòng An toàn thông tin | Owner nghiệp vụ | Kiểm toán nội bộ |
 | Phê duyệt xóa và gỡ legal hold | Quản trị dữ liệu | Trưởng bộ phận nghiệp vụ sở hữu dữ liệu | Pháp chế, Kiểm toán nội bộ | An toàn thông tin |
+| Dùng dữ liệu khách hàng cho mục đích mới hoặc chia sẻ ra ngoài (hồ sơ MKT-07, Ngày 2) | Đơn vị trình hồ sơ | Chủ tịch hội đồng dữ liệu | Trưởng khối Vận hành; Trưởng Marketing; Steward dữ liệu chuyến đi; DPO; Trưởng Data Engineering | Tổng giám đốc |
 
-Mỗi quyết định có đúng một A là chức danh. Đây là RACI cá nhân đề xuất ở Ngày 5. RACI nhóm làm ở Ngày 2 chỉ phủ hồ sơ MKT-07 (`capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md`, `0003-chia-se-doi-tac-bao-hiem.md`, người ký là Chủ tịch hội đồng dữ liệu); hai bảng chưa được đối chiếu với nhau.
+Mỗi quyết định có đúng một A là chức danh. Đây là RACI cá nhân đề xuất ở Ngày 5. RACI nhóm làm ở Ngày 2 chỉ phủ hồ sơ MKT-07 (`capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md`, `0003-chia-se-doi-tac-bao-hiem.md`, người ký là Chủ tịch hội đồng dữ liệu). Đã đối chiếu ngày 15/12/2026: thêm dòng cuối của bảng theo hai quyết định Ngày 2, để quyết định dùng hoặc chia sẻ dữ liệu khách hàng cho mục đích mới có một A duy nhất là Chủ tịch hội đồng dữ liệu; các dòng Ngày 5 chỉ áp dụng cho định nghĩa, phân loại, cấp quyền và xóa dữ liệu.
 
 ## Glossary & catalog
 
