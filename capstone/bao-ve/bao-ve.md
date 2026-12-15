@@ -35,11 +35,13 @@
 
 > Ghi trong lúc hỏi đáp, sửa lại sau buổi. Ít nhất ba câu. Ghi cả câu nhóm chưa trả lời được.
 
+Ngày 15/12/2026 lab coach không tổ chức phần bảo vệ, nên nhóm không nhận câu hỏi nào từ hội đồng. Ba dòng dưới ghi ba câu hỏi chung nhóm đã chuẩn bị ở mục 3, không phải câu hội đồng đã hỏi.
+
 | # | Câu hỏi | Nhóm đã trả lời | Sau buổi, nhóm trả lời lại thế nào |
 |---:|---|---|---|
-| 1 | … | … | … |
-| 2 | … | … | … |
-| 3 | … | … | … |
+| 1 | Ai chịu trách nhiệm khi trợ lý làm lộ dữ liệu lần nữa (câu hỏi chung, chưa được hỏi) | Không có phiên hỏi đáp: ngày 15/12/2026 lab coach không tổ chức bảo vệ trước hội đồng, lớp chỉ làm và nộp bài. | Giữ câu trả lời ở mục 3: Giám đốc Chăm sóc khách hàng chỉ huy sự cố (`so-tay-su-co.md` mục 2); Trưởng nhóm An ninh thông tin khoanh vùng; DPO và Pháp chế đánh giá nghĩa vụ thông báo. |
+| 2 | Năm đầu tốn bao nhiêu, lấy từ ngân sách nào (câu hỏi chung, chưa được hỏi) | Không có phiên hỏi đáp: ngày 15/12/2026 lab coach không tổ chức bảo vệ trước hội đồng, lớp chỉ làm và nộp bài. | Giữ câu trả lời ở mục 3: khoảng 0,8 FTE và 180 triệu VND (144 triệu cộng 25% dự phòng), đơn giá 15 triệu VND/FTE/tháng là giả định. |
+| 3 | Luật nào bắt buộc CaseCo làm việc ưu tiên số 1, và nhóm đã kiểm ở nguồn nào (câu hỏi chung, chưa được hỏi) | Không có phiên hỏi đáp: ngày 15/12/2026 lab coach không tổ chức bảo vệ trước hội đồng, lớp chỉ làm và nộp bài. | Chưa trả lời đầy đủ: nhóm mới đọc tóm tắt của đề (`du-lieu/tom-tat-su-co.md`), chưa đối chiếu văn bản gốc Luật Bảo vệ dữ liệu cá nhân nên chưa khẳng định điều, khoản và thời hạn. |
 
 ## 5. Việc đã sửa sau bảo vệ
 
