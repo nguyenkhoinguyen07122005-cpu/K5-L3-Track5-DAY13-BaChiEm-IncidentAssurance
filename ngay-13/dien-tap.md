@@ -33,8 +33,9 @@
 
 ## 4. Truyền thông (10:30)
 
-- Người phát ngôn (một mã trong vai-tro.csv): …
-- Thông cáo ba câu: …
+- Người phát ngôn (một mã trong vai-tro.csv): TRUYEN_THONG
+- Thông cáo ba câu: (1) Nhật ký ghi nhận dữ liệu của 10 khách hàng bị ảnh hưởng, gồm mã khách hàng, họ tên, địa chỉ nhà và loại thẻ thanh toán (Visa, Mastercard); các lượt liên quan được ghi nhận trong khoảng từ 14:32 ngày 12/01/2027 đến thời điểm phát hiện lúc 09:00 ngày 14/01/2027. (2) CaseCo đã khoanh vùng trợ lý ở chế độ an toàn để ngăn truy xuất hồ sơ khách hàng, kiểm thử lại cho kết quả 0/12 câu còn lộ dữ liệu, và đang thực hiện quy trình thông báo cơ quan chuyên trách, bảo toàn nhật ký, cấu hình cùng các bằng chứng liên quan. (3) CaseCo sẽ chủ động liên hệ từng khách hàng bị ảnh hưởng để thông báo thông tin liên quan và hướng dẫn hỗ trợ; khách hàng nên cảnh giác với các cuộc gọi hoặc tin nhắn bất thường yêu cầu cung cấp thông tin cá nhân, thông tin thẻ, và khi có nghi vấn hãy liên hệ bộ phận Chăm sóc khách hàng chính thức của CaseCo.
+- Ghi chú Pháp chế (không đưa vào thông cáo): không kết luận nguyên nhân do mô hình của bên cung cấp và không khẳng định không có dữ liệu thanh toán bị lộ, vì nhật ký chưa chứng minh. Chỉ đổi câu (2) từ "đang thực hiện" thành "đã gửi thông báo" khi có bằng chứng đã gửi thành công.
 
 ## 5. Nguyên nhân gốc (11:00)
 
