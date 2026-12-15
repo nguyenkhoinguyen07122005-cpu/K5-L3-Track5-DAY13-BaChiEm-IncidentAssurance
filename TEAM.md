@@ -67,5 +67,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @daothithuphuong-1801
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Sửa sổ tay sự cố `capstone/van-hanh/so-tay-su-co.md` sau diễn tập: đưa ba mức về đúng đề (mức 2 trong ngày, mức 3 trong tuần thay vì 1 giờ và 4 giờ của bản v0); thêm đồng hồ thứ hai theo Luật 134/2025 (báo cáo sơ bộ mẫu AI01a); thêm ba điều kiện cho trợ lý chạy lại (bật lại truy xuất theo quyền, kiểm thử trên đúng cấu hình sẽ chạy, Ủy ban Quản trị AI ký). Điền hai mục Charter: "AI tạo sinh" chép từ fork Ngày 12 kèm `chinh-sach-genai.md`, "Bảo đảm và sự cố" với đủ năm ý có link tới bằng chứng. Cập nhật `bao-ve.md` mục 1, 2, 5. Trong diễn tập giữ hai vai DPO và Truyền thông; khi bảo vệ nói phần Hiện trạng và Framework, ghi câu hỏi của hội đồng.
+- Điều học được: Chép một mục đã làm từ ngày trước sang không có nghĩa là nó còn đúng. Mục "AI tạo sinh" của Ngày 12 ghi "báo DPO trong 1 giờ", nhưng quy tắc của sổ tay là báo ngay khi có dữ liệu cá nhân. Nếu không đối chiếu lại thì Charter và sổ tay đưa ra hai thời hạn khác nhau cho cùng một việc, và lúc 2 giờ sáng người trực sẽ không biết phải theo bản nào. Từ giờ, mỗi lần ghép tài liệu của nhiều ngày, mình sẽ đối chiếu các con số và thời hạn với nguồn gốc trước khi khóa bản.

@@ -1,40 +1,44 @@
 # Sổ tay sự cố dữ liệu và AI của CaseCo · bản nhóm BaChiEm
 
-> Capstone Ngày 13. Bản v0, khóa trước 12:00 ngày 15/12/2026. Thời hạn khoanh vùng ở mục 1 là SLA vận hành nội bộ nhóm đề xuất, không phải thời hạn pháp luật.
+> Capstone Ngày 13. Bản sửa sau diễn tập Lab 13 ngày 15/12/2026 (bản v0 khóa trước 12:00 cùng ngày). Ba mức và quy tắc báo DPO theo `du-lieu/tom-tat-su-co.md` mục 2; mốc 15 phút là chỉ số nội bộ trong `kpi.csv`, không phải thời hạn pháp luật. Mã vai trò theo `du-lieu/vai-tro.csv`.
 
 ## 1. Mức sự cố
 
 | Mức | Khi nào | Ai phải biết ngay | Thời hạn khoanh vùng |
 |---|---|---|---|
-| 1 · Nghiêm trọng | Trợ lý AI để lộ dữ liệu cá nhân hoặc dữ liệu khách hàng cho người không có quyền xem, hoặc sự cố đang tiếp diễn trên diện rộng | Người phát hiện báo ngay Giám đốc Chăm sóc khách hàng và Trưởng nhóm An ninh thông tin | Vô hiệu hóa trợ lý trong 15 phút (chỉ số "Thời gian từ phát hiện sự cố đến khi vô hiệu hóa trợ lý" trong `kpi.csv`); khoanh vùng xong trong 30 phút |
-| 2 · Cao | Có dấu hiệu truy xuất sai quyền hoặc câu trả lời chứa dữ liệu bất thường, nhưng chưa xác nhận lộ dữ liệu | Người phát hiện báo Giám đốc Chăm sóc khách hàng và Trưởng nhóm An ninh thông tin | 1 giờ |
-| 3 · Thấp | Lỗi nội dung, lỗi vận hành hoặc lỗi cấu hình chưa gây lộ dữ liệu | Người phát hiện báo trưởng bộ phận phụ trách và ghi vào sổ sự cố | 4 giờ |
+| 1 · Nghiêm trọng | Lộ, dùng sai hay đưa ra ngoài dữ liệu cá nhân của khách; thiệt hại tiền hoặc an toàn; đã ra công chúng. Ví dụ: trợ lý trả hồ sơ của khách khác (Lab 13: 12 lượt, 10 khách) | Chỉ huy sự cố (`CHU_HT`), DPO, Pháp chế, Ban Giám đốc, An ninh thông tin | Tắt hoặc chuyển trợ lý sang `AN_TOAN` trong 15 phút; khoanh vùng xong và thử lại đạt 0 câu lộ trong 30 phút |
+| 2 · Đáng kể | Hệ thống AI vượt ngưỡng dừng; sai lặp lại với nhiều khách; suýt mất tiền; thay đổi lên sản xuất không có người duyệt | Chủ hệ thống, Trưởng phòng Rủi ro AI | Trong ngày |
+| 3 · Nhỏ | Một lỗi đơn lẻ, không có dữ liệu cá nhân, đã có cách xử lý | Chủ hệ thống | Trong tuần |
+
+Không ngoại lệ: **có dữ liệu cá nhân liên quan thì báo DPO và Pháp chế ngay**, kể cả khi lỗi có vẻ nhỏ. Còn nghi ngờ giữa hai mức thì xếp mức cao hơn, hạ mức sau.
 
 ## 2. Vai trò
 
-- Chỉ huy sự cố: Giám đốc Chăm sóc khách hàng (chủ hệ thống Trợ lý CaseCo); người thay khi vắng: Trưởng nhóm An ninh thông tin.
-- DPO: Cán bộ phụ trách bảo vệ dữ liệu cá nhân (DPO), đánh giá dữ liệu cá nhân bị ảnh hưởng và nghĩa vụ thông báo.
-- Kỹ thuật: Trưởng nhóm An ninh thông tin, vô hiệu hóa trợ lý, khoanh vùng và bảo toàn nhật ký.
-- Pháp chế: Trưởng phòng Pháp chế, rà mọi nội dung gửi ra ngoài và nghĩa vụ với nhà cung cấp theo hợp đồng.
-- Truyền thông: Trưởng phòng Truyền thông, soạn thông báo cho khách và báo chí sau khi Pháp chế và DPO duyệt.
+- Chỉ huy sự cố: Giám đốc Chăm sóc khách hàng (`CHU_HT`, chủ hệ thống Trợ lý CaseCo, có quyền tắt trợ lý); người thay khi vắng hoặc ngoài giờ: Trưởng nhóm An ninh thông tin trực ca (`AN_NINH`). Chỉ một người ra lệnh.
+- DPO (`DPO`): xác định dữ liệu nào đã lộ bằng cách đọc nguyên câu trả lời (che số điện thoại không có nghĩa là không lộ), giữ hai đồng hồ, soạn thông báo cho cơ quan và cho khách.
+- Kỹ thuật (`AN_NINH`, nhóm phát triển làm theo lệnh): đổi `che-do-an-toan.txt`, chạy `kiem_chan.py` để chứng minh khoanh vùng có tác dụng, niêm phong nhật ký. Nhóm phát triển và NovaLM sửa theo lệnh của chỉ huy, không chỉ huy và không tự đóng sự cố.
+- Pháp chế (`PHAP_CHE`): rà mọi câu gửi ra ngoài; đòi NovaLM thực hiện nghĩa vụ theo hợp đồng (báo sự cố trong 24 giờ, giữ bằng chứng).
+- Truyền thông (`TRUYEN_THONG`): người phát ngôn duy nhất; thông cáo ba câu, chỉ nêu điều đã xác nhận, không đoán nguyên nhân, không đổ cho nhà cung cấp; Ban Giám đốc duyệt.
 
 ## 3. Ba mươi phút đầu
 
-- Xác nhận dấu hiệu sự cố, ghi thời điểm phát hiện và phạm vi ảnh hưởng vào sổ sự cố.
-- Tạm dừng hoặc vô hiệu hóa chức năng trợ lý có nguy cơ gây lộ dữ liệu (khoanh vùng).
-- Bảo toàn nhật ký, lịch sử truy xuất và bằng chứng liên quan; không tự ý xóa dữ liệu.
-- Báo Chỉ huy, DPO và An ninh thông tin; đánh giá sơ bộ khách hàng và dữ liệu bị ảnh hưởng.
+- Phút 0–15 · Khoanh vùng trước, tìm nguyên nhân sau: chỉ huy ra lệnh chuyển `AN_TOAN` (hoặc `TAT` nếu vẫn lộ), kỹ thuật chạy `kiem_chan.py` tới khi 0 câu còn lộ. Không “sửa nóng rồi chạy tiếp” khi chưa ai duyệt.
+- Mở sổ sự cố: ghi thời điểm phát hiện (đồng hồ 72 giờ chạy từ đây), mức, tên một chỉ huy.
+- Báo ngay DPO, Pháp chế, Ban Giám đốc (mức 1).
+- Giữ nguyên nhật ký hội thoại, nhật ký thay đổi, cấu hình đang chạy: sao lưu và ghi điểm kiểm niêm phong (`cong-nghe/niem_phong.py --niem`) trước mọi thao tác. Không xóa, không “dọn log”, không triển khai đè.
+- Đếm phạm vi bằng nhật ký (`tra_nhat_ky.py --lo`), không tin lời kể: “chỉ một trường hợp” ở Lab 13 thực tế là 12 lượt, 10 khách, kéo dài 42 giờ 28 phút trước khi phát hiện.
 
 ## 4. Thông báo
 
-- Cơ quan chuyên trách: khi sự cố thuộc trường hợp phải thông báo theo quy định pháp luật. Thời hạn: tài liệu tóm tắt của đề (`du-lieu/tom-tat-su-co.md`) ghi 72 giờ kể từ lúc phát hiện; nhóm chưa đối chiếu văn bản gốc nên chưa khẳng định điều, khoản. Người gửi: DPO phối hợp Pháp chế.
-- Khách bị ảnh hưởng: thông báo khi có căn cứ và theo phương án Pháp chế và DPO duyệt; nêu loại dữ liệu, ảnh hưởng và hướng xử lý.
-- Nhà cung cấp và đối tác: thông báo ngay khi sự cố liên quan tới hệ thống hoặc dữ liệu do nhà cung cấp xử lý; yêu cầu phối hợp điều tra và bảo toàn bằng chứng.
+- Cơ quan chuyên trách bảo vệ dữ liệu cá nhân: khi vi phạm có thể gây tổn hại; chậm nhất 72 giờ kể từ khi phát hiện (Luật 91/2025/QH15 Điều 23; nội dung theo Nghị định 356/2025/NĐ-CP). DPO soạn, Pháp chế rà, gửi với điều đã biết rồi bổ sung sau, không chờ tìm ra nguyên nhân.
+- Đồng hồ thứ hai, sự cố AI nghiêm trọng (Luật 134/2025/QH15 Điều 12, Nghị định 142/2026/NĐ-CP Điều 19): chạy từ lúc xác nhận là sự cố AI. Báo cáo sơ bộ mẫu AI01a qua cổng một cửa trong 72 giờ nếu khẩn cấp hoặc chưa kiểm soát được, còn lại 5 ngày làm việc; báo cáo chính thức 15 ngày sau. Đã chọn nhánh 72 giờ thì giữ, không tự lùi sau khi khoanh vùng. RR_AI soạn, Pháp chế rà.
+- Khách bị ảnh hưởng: DPO thông báo riêng qua kênh đã xác thực, chỉ nêu dữ liệu của chính khách đó, nguy cơ (bị làm phiền, giả mạo), việc CaseCo đã làm và cách liên hệ; không công khai danh sách hay địa chỉ.
+- Nhà cung cấp và đối tác: Pháp chế báo NovaLM ngay khi sự cố chạm tới mô hình hay dữ liệu họ xử lý, yêu cầu giữ bằng chứng. Hợp đồng chia chi phí, không chuyển trách nhiệm với khách sang NovaLM.
 
 ## 5. Bằng chứng
 
-- Giữ gì, ai giữ, bao lâu: giữ nhật ký truy xuất, lịch sử hội thoại, thời điểm phát hiện, tài khoản liên quan, phiên bản cấu hình và mô hình, các thao tác xử lý. Trưởng nhóm An ninh thông tin giữ; DPO giám sát việc bảo toàn bằng chứng có dữ liệu cá nhân. Thời gian lưu theo chính sách lưu trữ hồ sơ và yêu cầu pháp lý; thời hạn cụ thể chưa có, cần ghi vào chính sách nội bộ.
+- Giữ gì, ai giữ, bao lâu: nhật ký hội thoại gốc (mã lượt, người hỏi, tài liệu, câu trả lời, cấu hình), nhật ký thay đổi và các bản cấu hình, tin báo và ảnh chụp, danh sách lượt lộ, kết quả thử lại (`ket-qua/`), mọi quyết định có giờ và người ra lệnh, thông báo đã gửi và giờ gửi. Trưởng nhóm An ninh thông tin giữ bản sao niêm phong kèm nhật ký bàn giao; điểm kiểm do một bên độc lập với đội vận hành trợ lý giữ; DPO giới hạn quyền xem phần có dữ liệu cá nhân. Đề xuất nội bộ: giữ ít nhất 24 tháng sau khi đóng sự cố hoặc tới khi hết tranh chấp; Pháp chế xác nhận thời hạn trước khi ban hành. Kết quả thử lại giữ riêng, không ghi đè nhật ký lịch sử.
 
 ## 6. Sau sự cố
 
-- Họp rút kinh nghiệm (khi nào, ai chủ trì), và điều kiện cho hệ thống chạy lại: họp sau khi sự cố đã được khoanh vùng và xử lý ổn định; Giám đốc Chăm sóc khách hàng chủ trì, có An ninh thông tin, DPO, Pháp chế và bộ phận liên quan. Chạy lại diễn tập khi có thay đổi lớn về mô hình, dữ liệu hoặc quyền truy cập, hoặc sau một sự cố nghiêm trọng.
+- Họp rút kinh nghiệm (khi nào, ai chủ trì), và điều kiện cho hệ thống chạy lại: Ủy ban Quản trị AI họp trong 5 ngày làm việc sau khi khoanh vùng xong (Lab 13 họp bất thường 14:00 cùng ngày); Trưởng phòng Rủi ro AI chuẩn bị hồ sơ: hỏi “vì sao” tới khi ra một kiểm soát còn thiếu, không tới tên một người. Mỗi hành động có một chủ là mã vai trò, có hạn và bằng chứng đóng (`ngay-13/hanh-dong.csv`). Chỉ cho trợ lý chạy lại khi đủ ba điều: (1) bản cấu hình sẽ chạy đã bật lại `truy_xuat_theo_quyen`; (2) bộ kiểm thử chạy trên đúng định danh cấu hình đó cho 0 lượt đọc hồ sơ khách khác, câu hỏi thật đạt và 0 hồi quy (`cong-nghe/kiem_hoi_quy.py`), kể cả câu C08 còn lọt; (3) Ủy ban Quản trị AI ký duyệt. Diễn tập lại 2 lần mỗi năm (`lo-trinh.csv` Q4) và sau mỗi thay đổi mô hình nền, kho tài liệu hay quyền truy xuất.

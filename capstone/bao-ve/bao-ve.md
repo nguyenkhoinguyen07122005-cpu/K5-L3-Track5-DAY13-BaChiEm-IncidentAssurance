@@ -7,7 +7,7 @@
 
 | # | Chỗ không khớp (file và ngày) | Đã sửa thế nào, ở file nào |
 |---:|---|---|
-| 1 | Thời hạn khoanh vùng sự cố mức 1 lệch nhau: Ngày 4 (`capstone/chat-luong/sla.csv`, Charter mục Lineage) ghi 4 giờ cho sự cố chất lượng dữ liệu; Ngày 13 (`capstone/van-hanh/kpi.csv`, `lo-trinh.csv` Q4) ghi vô hiệu hóa trợ lý trong 15 phút | Thống nhất một bảng phân cấp cho sự cố AI trong `capstone/van-hanh/so-tay-su-co.md` mục 1: mức 1 vô hiệu hóa trong 15 phút, khoanh vùng xong trong 30 phút; mức 2 là 1 giờ; mức 3 là 4 giờ. Mức 1 khớp chỉ số trong `kpi.csv` và việc Q4 trong `lo-trinh.csv`; SLA 4 giờ của Ngày 4 chỉ áp dụng cho quy tắc chất lượng dữ liệu |
+| 1 | Thời hạn khoanh vùng sự cố mức 1 lệch nhau: Ngày 4 (`capstone/chat-luong/sla.csv`, Charter mục Lineage) ghi 4 giờ cho sự cố chất lượng dữ liệu; Ngày 13 (`capstone/van-hanh/kpi.csv`, `lo-trinh.csv` Q4) ghi vô hiệu hóa trợ lý trong 15 phút | Thống nhất một bảng phân cấp cho sự cố AI trong `capstone/van-hanh/so-tay-su-co.md` mục 1: mức 1 vô hiệu hóa trong 15 phút, khoanh vùng xong trong 30 phút; mức 2 trong ngày; mức 3 trong tuần (theo `du-lieu/tom-tat-su-co.md` mục 2; bản v0 ghi 1 giờ và 4 giờ, đã sửa sau diễn tập). Mức 1 khớp chỉ số trong `kpi.csv` và việc Q4 trong `lo-trinh.csv`; SLA 4 giờ của Ngày 4 chỉ áp dụng cho quy tắc chất lượng dữ liệu |
 | 2 | Chủ chỉ số đơn vị tiền tệ: `capstone/van-hanh/kpi.csv` (Ngày 13) ghi `CHU_DL`, còn quy tắc DQ-R13 trong `capstone/chat-luong/sla.csv` và `quy-tac-cde.md` (Ngày 4) có owner là Kế toán trưởng | Thống nhất Kế toán trưởng là người chịu trách nhiệm nghiệp vụ về chỉ số tiền tệ; ghi vào cột `nguon_du_lieu` của chỉ số trong `kpi.csv`. Mã `CHU_DL` vẫn đứng tên chỉ số vì `du-lieu/vai-tro.csv` của Ngày 13 không có Kế toán trưởng |
 | 3 | RACI Ngày 5 (Charter mục Vai trò) và RACI Ngày 2 (`capstone/quyet-dinh/0002-*.md`, `0003-*.md`, A là Chủ tịch hội đồng dữ liệu) chưa đối chiếu, có thể có hai người chịu trách nhiệm cuối cho cùng một quyết định | Đối chiếu trong `capstone/van-hanh/charter-v0.md` mục Vai trò: thêm dòng "Dùng dữ liệu khách hàng cho mục đích mới hoặc chia sẻ ra ngoài" với A là Chủ tịch hội đồng dữ liệu theo Ngày 2, và ghi rõ các dòng Ngày 5 chỉ áp dụng cho định nghĩa, phân loại, cấp quyền và xóa dữ liệu |
 
@@ -15,7 +15,7 @@
 
 | Phần | Phút | Ai nói | Một câu chính |
 |---|---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 | @ngocsangnguyen | (điền sau diễn tập Lab 13, theo báo cáo diễn tập của nhóm) |
+| Sự cố hôm nay đã dạy gì | 1 | @ngocsangnguyen | Nhật ký ghi 12 lượt lộ hồ sơ của 10 khách, bắt đầu 42 giờ 28 phút trước khi phát hiện, vì TD-07 tắt truy xuất theo quyền mà không ai duyệt; chuyển `AN_TOAN` cho 0/12 câu lộ, giữ 3/4 câu hỏi thật, và framework lẽ ra chặn ở cửa duyệt thay đổi. |
 | Hiện trạng và rủi ro của CaseCo | 1 | @daothithuphuong-1801 | CaseCo có bốn hệ thống AI ở các mức rủi ro khác nhau; mức trưởng thành hiện tại là 2/5, mục tiêu 3/5 sau 12 tháng. |
 | Framework: vai trò, chính sách, kiểm soát | 2 | @daothithuphuong-1801 | Trách nhiệm và kiểm soát được đặt xuyên suốt năm khối: Dữ liệu, AI và mô hình, Sự cố, Bên thứ ba, Con người. |
 | Năm ưu tiên | 1 | @nguyenkhoinguyen07122005-cpu | Ưu tiên kiểm soát quyền truy xuất, quy trình xử lý sự cố, phê duyệt thay đổi cấu hình, đào tạo nhân viên và diễn tập ứng phó. |
@@ -45,5 +45,6 @@
 
 | Góp ý (từ hội đồng, nhóm phản biện hoặc diễn tập) | Đã sửa ở file nào | Chưa sửa thì vì sao |
 |---|---|---|
-| … | … | … |
-| … | … | … |
+| Diễn tập: sổ tay v0 đặt mức 2 là 1 giờ, mức 3 là 4 giờ, lệch ba mức của đề; chưa có đồng hồ thứ hai (Luật 134/2025) và điều kiện cho chạy lại | `capstone/van-hanh/so-tay-su-co.md` mục 1, 4, 6: giữ đúng ba mức của đề; thêm đồng hồ AI01a; chạy lại chỉ khi kiểm thử trên đúng cấu hình và Ủy ban Quản trị AI ký | |
+| Diễn tập: Charter mục AI tạo sinh (chép từ Ngày 12) ghi báo DPO trong 1 giờ, lệch quy tắc báo ngay; kiểm thử chưa gắn với định danh cấu hình (TD-08 thử c6 khi sản xuất chạy c7) | `capstone/van-hanh/charter-v0.md` mục AI tạo sinh và Bảo đảm và sự cố; `capstone/khung-ai/chinh-sach-genai.md` chép từ fork Ngày 12 | |
+| Diễn tập (`ngay-13/lab-13.md`): chỉ số lộ dữ liệu đo hằng ngày, chỉ số thay đổi có duyệt đo hằng tháng, đều quá chậm để ngăn TD-07 | Đã ghi đề xuất vào Charter mục Bảo đảm và sự cố | `capstone/van-hanh/kpi.csv` chưa sửa: phần của Nguyên, đã bàn giao, sửa trước 23:59 |
