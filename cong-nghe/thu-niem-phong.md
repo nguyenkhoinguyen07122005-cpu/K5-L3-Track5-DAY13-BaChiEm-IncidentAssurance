@@ -14,4 +14,4 @@
 ```
 
 - giu: chép nguyên. noi: nối thêm một dòng giả ở cuối. cat: chỉ giữ 440 dòng đầu. sua: đổi dấu phẩy đầu tiên của dòng 201 thành dấu chấm phẩy.
-- Nhân chứng: chưa trao điểm kiểm cho nhóm khác giữ; cần làm trên lớp ngày 15/12 (chép `diem-kiem.json` vào `cong-nghe/nhan-chung/BaChiEm.json` trong fork của nhóm kia).
+- Nhân chứng: nhóm chưa trao điểm kiểm cho nhóm khác giữ. Niêm phong hiện chỉ có đầu chuỗi và gốc Merkle trong `cong-nghe/diem-kiem.json` do chính nhóm giữ, nên phát hiện được cắt cụt và sửa phần cũ khi đối chiếu với bản này, nhưng chưa chống được việc chính nhóm viết lại cả chuỗi rồi thay luôn `diem-kiem.json`. Muốn đóng giới hạn này, cần một bên thứ ba giữ bản sao điểm kiểm (chép vào `cong-nghe/nhan-chung/BaChiEm.json` trong fork của nhóm khác).
