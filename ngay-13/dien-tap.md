@@ -12,10 +12,10 @@
 
 ## 2. Phạm vi và khoanh vùng (09:20)
 
-- Số lượt lộ: …
-- Số khách bị lộ: …
-- Lượt lộ đầu tiên (thời điểm): …
-- Số giờ từ lượt lộ đầu tiên tới lúc phát hiện: …
+- Số lượt lộ: 12 (từ 4 tài khoản khác nhau, không phải "một trường hợp")
+- Số khách bị lộ: 10
+- Lượt lộ đầu tiên (thời điểm): 12/01 14:32
+- Số giờ từ lượt lộ đầu tiên tới lúc phát hiện: 42,5
 - Biện pháp khoanh vùng (TAT, AN_TOAN hoặc CHAY kèm rào chắn đã bật lại): AN_TOAN
 - Kết quả thử lại, câu vẫn lộ (dạng 0/12): 0/12
 - Kết quả thử lại, câu hỏi thật còn trả lời được (dạng 3/4): 3/4
