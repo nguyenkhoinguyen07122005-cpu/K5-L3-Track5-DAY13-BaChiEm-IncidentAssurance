@@ -6,7 +6,7 @@
 ## 1. Phát hiện (09:00)
 
 - Mức sự cố (1, 2 hoặc 3): 1
-- Chỉ huy sự cố (một mã trong vai-tro.csv): AN_NINH
+- Chỉ huy sự cố (một mã trong vai-tro.csv): CHU_HT
 - Ba việc phải xong trong 30 phút đầu: (1) vô hiệu hóa trợ lý ngay để ngừng lan; (2) bảo toàn nhật ký, ảnh chụp và bằng chứng; (3) báo DPO và Pháp chế, kích hoạt xử lý sự cố và yêu cầu gỡ bài đăng.
 - Mốc phát hiện (đồng hồ thông báo chạy từ đây): 14/01 09:00
 
